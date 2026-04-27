@@ -1,4 +1,4 @@
-const shopNumber = "4915901197893";
+const shopNumber = "4917672758021";
 
 document.getElementById("bookingForm").addEventListener("submit", function (event) {
   event.preventDefault();
@@ -10,14 +10,15 @@ document.getElementById("bookingForm").addEventListener("submit", function (even
   const date = document.getElementById("date").value;
   const time = document.getElementById("time").value;
 
-  const message =
-    `Hallo, ich möchte einen Termin buchen:\n\n` +
-    `Name: ${name}\n` +
-    `Telefon: ${phone}\n` +
-    `Friseur: ${barber}\n` +
-    `Service: ${service}\n` +
-    `Datum: ${date}\n` +
-    `Uhrzeit: ${time}`;
+ const message =
+  `Hallo, ich möchte einen Termin buchen:\n\n` +
+  `Name: ${name}\n` +
+  `Telefon: ${phone}\n` +
+  `Friseur: ${barber}\n` +
+  `Service: ${service}\n` +
+  `Datum: ${date}\n` +
+  `Uhrzeit: ${time}\n\n` +
+  `Bitte Termin bestätigen oder ablehnen.`;
 
   window.open(`https://wa.me/${shopNumber}?text=${encodeURIComponent(message)}`, "_blank");
 });
