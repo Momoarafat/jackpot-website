@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, rgba(207, 165, 72, 0.45), transparent 28%),
+    linear-gradient(135deg, #050505, #17120c 45%, #050505);
+}
+
+.hero::before {
+  content: "JACKPOT";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14vw;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: rgba(207, 165, 72, 0.08);
+  transform: rotate(-8deg);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.nav {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin: 30px;
+  padding: 14px 24px;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+}
+
+.logo-circle {
+  height: 42px;
+  width: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #b98a2c;
+  color: black;
+  font-size: 24px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 70px auto;
+  padding: 0 30px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 50px;
+  align-items: center;
+}
+
+h1 {
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 1.02;
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 650px;
+  font-size: 24px;
+  line-height: 1.6;
+  color: #e7e7e7;
+}
+
+.btn {
+  display: inline-block;
+  border: 0;
+  border-radius: 18px;
+  background: #c79a3a;
+  color: #080808;
+  padding: 16px 28px;
+  font-size: 18px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero-card {
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 36px;
+  padding: 42px;
+  background: rgba(255,255,255,0.06);
+  text-align: center;
+  box-shadow: 0 25px 80px rgba(0,0,0,0.45);
+}
+
+.logo-box {
+  margin: 0 auto 30px;
+  width: 240px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  background: rgba(0,0,0,0.72);
+  border: 1px solid rgba(207,165,72,0.55);
+}
+
+.crown {
+  font-size: 58px;
+  color: #c79a3a;
+}
+
+.brand {
+  font-size: 34px;
+  font-weight: 900;
+  color: #c79a3a;
+  letter-spacing: 0.12em;
+}
+
+.small {
+  margin-top: 6px;
+  color: #c79a3a;
+  letter-spacing: 0.25em;
+}
+
+.section {
+  padding: 70px 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 42px;
+  margin-bottom: 28px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  min-height: 180px;
+  padding: 28px;
+  border-radius: 28px;
+  background: #171717;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.card h3 {
+  font-size: 24px;
+}
+
+.card p {
+  color: #cfcfcf;
+}
+
+.card strong {
+  font-size: 32px;
+  color: #c79a3a;
+}
+
+.offer {
+  background: linear-gradient(135deg, #22190a, #111);
+  border-color: #c79a3a;
+}
+
+.booking {
+  background: #fff;
+  color: #111;
+  border-radius: 38px;
+  margin-top: 30px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+input, select {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.qr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.qr img {
+  width: 220px;
+  height: 220px;
+  padding: 16px;
+  background: white;
+  border-radius: 24px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #050505;
+  color: #ddd;
+}
+
+@media (max-width: 850px) {
+  .hero-content,
+  .services,
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    padding: 25px;
+  }
+
+  .qr {
+    flex-direction: column;
+    text-align: center;
+  }
+}
